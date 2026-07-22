@@ -2,7 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 
 import {
-  BrowserRouter,
+  HashRouter,
   Routes,
   Route,
 } from "react-router-dom";
@@ -13,15 +13,10 @@ import Tours from "./Pages/Tours";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter>
-
+  <HashRouter>
     <Routes>
-
       <Route path="/" element={<App />} />
-
       <Route path="/tours" element={<Tours />} />
-
     </Routes>
-
-  </BrowserRouter>
+  </HashRouter>
 );
